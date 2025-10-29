@@ -16,6 +16,7 @@ header {
     color: white;
     padding: 2rem 1rem;
     text-align: center;
+    z-index: 10;
 }
 
 h1 {
@@ -55,44 +56,40 @@ nav {
     background-color: #34495e;
 }
 
-.container {
+.content {
     max-width: 1200px;
     margin: 2rem auto;
     padding: 0 1rem;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
 }
 
-@media (max-width: 768px) {
-    .container {
-        grid-template-columns: 1fr;
-    }
-}
-
-.content {
-    background-color: white;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    padding: 2rem;
+.map-section {
+    max-width: 1200px;
+    margin: 2rem auto 0;
+    padding: 0 1rem;
 }
 
 .map-container {
     height: 600px;
+    padding: 0 50px;
+    z-index: 0;
     border-radius: 8px;
     overflow: hidden;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
 }
 
 #map {
     height: 100%;
     width: 100%;
+    z-index: 0;
 }
 
 .object-section {
     margin-bottom: 3rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid #eee;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 .object-section:last-of-type {
@@ -152,4 +149,10 @@ footer {
 
 .back-to-top:hover {
     background-color: #2980b9;
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+    }
 }
